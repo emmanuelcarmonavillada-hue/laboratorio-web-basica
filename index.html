@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finca El Paraíso</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero" id="inicio">
+            <nav class="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Campo fresco, sabor real</span>
+                    <h1>Finca El Paraíso</h1>
+                    <p>
+                        Productos frescos del campo a tu hogar, con una imagen moderna,
+                        cálida y natural que transmite confianza desde el primer vistazo.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#productos">Ver productos</a>
+                        <button class="btn btn-secondary" id="botonMensaje">Ver mensaje del campo</button>
+                    </div>
+
+                    <p id="mensajeCampo" class="mensaje-campo"></p>
+                </div>
+
+                <aside class="hero-card">
+                    <div class="badge">100% Natural</div>
+                    <h2>Lo mejor de la finca, presentado con estilo</h2>
+                    <p>
+                        Una experiencia visual más limpia, llamativa y profesional para tu página.
+                    </p>
+
+                    <div class="mini-stats">
+                        <div>
+                            <strong>3</strong>
+                            <span>Productos destacados</span>
+                        </div>
+                        <div>
+                            <strong>4</strong>
+                            <span>Servicios disponibles</span>
+                        </div>
+                        <div>
+                            <strong>1</strong>
+                            <span>Formulario directo</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </header>
+
+        <main>
+            <section class="seccion intro-panel">
+                <div>
+                    <span class="section-label">Bienvenidos</span>
+                    <h2>Una finca rural con esencia moderna</h2>
+                    <p>
+                        Somos una finca dedicada a la producción de frutas y verduras frescas.
+                        Nuestro objetivo es ofrecer productos naturales, de buena calidad y con
+                        una presentación que se vea tan bien como sabe.
+                    </p>
+                </div>
+
+                <div class="feature-list">
+                    <article>
+                        <h3>Frescura</h3>
+                        <p>Selección diaria para mantener calidad y sabor.</p>
+                    </article>
+                    <article>
+                        <h3>Confianza</h3>
+                        <p>Una imagen clara y ordenada que inspira cercanía.</p>
+                    </article>
+                    <article>
+                        <h3>Atención</h3>
+                        <p>Contacto rápido para resolver dudas y pedidos.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="productos" class="seccion">
+                <div class="section-heading">
+                    <span class="section-label">Productos</span>
+                    <h2>Productos destacados de la finca</h2>
+                    <p>Tarjetas más limpias y visuales para mostrar lo que ofreces.</p>
+                </div>
+
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <div class="tarjeta-icon">01</div>
+                        <h3>Tomate</h3>
+                        <p>Tomates frescos y naturales cultivados en la finca.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="tarjeta-icon">02</div>
+                        <h3>Café</h3>
+                        <p>Café artesanal de alta calidad y aroma natural.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="tarjeta-icon">03</div>
+                        <h3>Plátano</h3>
+                        <p>Plátano verde y maduro listo para consumo.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="servicios" class="seccion split-section">
+                <div class="section-heading">
+                    <span class="section-label">Servicios</span>
+                    <h2>Todo lo que puedes encontrar aquí</h2>
+                    <p>Una sección más elegante para destacar la propuesta de valor.</p>
+                </div>
+
+                <div class="services-card">
+                    <ul class="servicios-lista">
+                        <li>Venta de productos agrícolas</li>
+                        <li>Visitas guiadas a la finca</li>
+                        <li>Entrega a domicilio</li>
+                        <li>Experiencia rural para estudiantes</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="contacto" class="seccion contacto-section">
+                <div class="section-heading">
+                    <span class="section-label">Contacto</span>
+                    <h2>Escríbenos y te respondemos rápido</h2>
+                    <p>Un formulario más presentable, cómodo y fácil de completar.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <form id="formulario" class="contact-form">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" required placeholder="Tu nombre">
+
+                        <label for="correo">Correo</label>
+                        <input type="email" id="correo" required placeholder="tu@correo.com">
+
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" required placeholder="Cuéntanos qué necesitas"></textarea>
+
+                        <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+                    </form>
+
+                    <aside class="contact-card">
+                        <h3>Atención cercana</h3>
+                        <p>
+                            Si buscas una presentación más bonita para tu proyecto, esta
+                            versión ya deja una impresión mucho más profesional.
+                        </p>
+                        <p id="respuestaFormulario" class="respuesta-formulario"></p>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pie">
+            <p>Finca El Paraíso 2026 - Página creada para laboratorio</p>
+        </footer>
+    </div>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
